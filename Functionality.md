@@ -8,3 +8,6 @@ We do not have our own custom queries as our use for queries were handles by our
 Admin - Admins can create and view both quizzes and memes. They can also edit user info.
 Subscriber (default) - can only view memes and quizzes and can create memes
 TypicalMember - Has access to memes only
+Free acc to use:
+Uname: das
+Password:1234
